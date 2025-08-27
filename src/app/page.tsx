@@ -90,10 +90,10 @@ export default function Home() {
   }, [urlType]);
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-background p-4 sm:p-6 lg:p-8">
+    <div className="flex flex-col items-center justify-center min-h-screen  p-4 sm:p-6 lg:p-8 bg-[#F0F4F8]">
       <div className="w-full max-w-2xl mx-auto">
         <header className="text-center mb-10">
-          <h1 className="text-4xl sm:text-5xl font-bold font-headline tracking-tight text-foreground">
+          <h1 className="text-4xl sm:text-5xl font-bold font-headline tracking-tight text-[#334E68]">
             Content Summarizer
           </h1>
           <p className="mt-3 text-lg text-muted-foreground">
@@ -127,7 +127,7 @@ export default function Home() {
             <Button
               type="submit"
               disabled={isPending}
-              className="w-full py-6 rounded-full font-bold text-base shadow-lg transition-transform transform hover:scale-105"
+              className="w-full py-6 rounded-full font-bold text-base shadow-lg bg-[#48BB78] hover:bg-[#48BB78] hover:opacity-85 transition-transform transform hover:scale-105"
             >
               {isPending ? (
                 <>
